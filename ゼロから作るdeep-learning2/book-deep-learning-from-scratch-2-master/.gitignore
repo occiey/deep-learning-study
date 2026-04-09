@@ -1,0 +1,12 @@
+# virtual env
+venv/
+
+# IDE
+.idea/
+
+# pycache
+*/__pycache__
+
+# dataset
+dataset/ptb.*.*
+*/*.pkl

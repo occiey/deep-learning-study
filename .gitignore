@@ -1,0 +1,11 @@
+# データセット（大容量ファイル）
+*.pkl
+*.h5
+*.npz
+*.npy
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
